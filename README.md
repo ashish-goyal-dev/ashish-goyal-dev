@@ -1,9 +1,17 @@
 <h1 align="center">Hi 👋, I'm Ashish</h1>
-<h3 align="center">Senior Full Stack Developer 🤓 | Turning Coffee ☕ into Code 💻 and Bugs into Features 🐛 | India 🇮🇳</h3>
+<h3 align="center">👨‍💻 Senior Full Stack Developer | Software Engineer | 11+ Years of Experience 🇮🇳</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ashish-goyal-dev&label=Profile%20views&color=0e75b6&style=flat" alt="ashish-goyal-dev" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ashish-goyal-dev" alt="ashish-goyal-dev" /></a> </p>
+
+- 🌱 Currently Exploring: **Agentic AI, AI Agents & LLM-powered Applications.**
+
+- 💬 Ask me about: **React.js, NestJS, Node.js, Microservices Architecture, AWS, Event-Driven Architecture, JavaScript, TypeScript, Wordpress & PHP 🚀**
+
+- 📫 Reach me at: **ashishgoyal1402@gmail.com**
+
+- ☕ Turning coffee into code **and complex problems into elegant solutions! 😎**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
