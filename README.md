@@ -1,31 +1,159 @@
-<h1 align="center">Hi 👋, I'm Ashish</h1>
-<h3 align="center">👨‍💻 Senior Full Stack Developer | Software Engineer | 11+ Years of Experience 🇮🇳</h3>
+# 👋 Hi, I'm Ashish Dev
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ashish-goyal-dev&label=Profile%20views&color=0e75b6&style=flat" alt="ashish-goyal-dev" /> </p>
+### Senior Full Stack Developer | Software Engineer | 13+ Years of Experience 🇮🇳
 
-- 🌱 Currently Exploring: **Agentic AI, AI Agents & LLM-powered Applications.**
+🚀 Building scalable web applications, distributed systems, and cloud-native solutions.
 
-- 💬 Ask me about: **React.js, NestJS, Node.js, Microservices Architecture, AWS, Event-Driven Architecture, JavaScript, TypeScript, Wordpress & PHP 🚀**
+I am a passionate Full Stack Developer specializing in modern frontend and backend technologies, microservices architecture, and AWS cloud services.
 
-- 📫 Reach me at: **ashishgoyal1402@gmail.com**
+- 💻 **Expertise:** React.js, NestJS, Node.js, TypeScript, JavaScript
+- ☁️ **Cloud & DevOps:** AWS, Docker, CI/CD
+- 🏗️ **Architecture:** Microservices, Event-Driven Architecture, REST APIs
+- 🗄️ **Databases:** PostgreSQL, MySQL, MongoDB, DynamoDB
+- 🤖 **Currently Exploring:** Agentic AI, AI Agents & LLM-powered Applications
+- 💬 **Ask me about:** React.js, NestJS, Node.js, AWS, System Design & Microservices
+- 📫 **Email:** [ashishgoyal1402@gmail.com](mailto\:ashishgoyal1402@gmail.com)
 
-- ☕ Turning coffee into code **and complex problems into elegant solutions! 😎**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ashish100100" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ashish100100" height="30" width="40" /></a>
-</p>
+## 🌐 Connect With Me
 
-<h3 align="left">Programming Languages | Backend Development | Cloud:</h3>
-<p align="left"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+\<p align="left">
+\<a href="[https://linkedin.com/in/ashish100100](https://linkedin.com/in/ashish100100)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+\</a>
+\<a href="mailto\:ashishgoyal1402\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
+\</a>
+\</p>
 
-<h3 align="left">Frontend Development:</h3>
-<p align="left"> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> </p>
+---
 
-<h3 align="left">Database:</h3>
-<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> </p>
+## 🛠️ Technical Skills & Expertise
 
-<h3 align="left">Tools:</h3>
-<p align="left"> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a>&nbsp;&nbsp;<a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> </p>
+### Frontend Development
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ashish-goyal-dev&" alt="ashish-goyal-dev" /></p>
+
+
+
+
+
+\
+
+
+### Backend Development
+
+
+
+
+\
+
+
+### Cloud, DevOps & Architecture
+
+
+
+
+
+\
+
+
+**AWS Services:** EC2, S3, DynamoDB, EventBridge, CloudWatch, SES
+
+### Databases
+
+
+
+
+\
+
+
+### Tools & Testing
+
+
+
+\
+
+
+---
+
+## 🏗️ Architecture & Engineering
+
+- Microservices Architecture
+- Event-Driven Architecture
+- Distributed Systems
+- API Gateway & Reverse Proxy
+- Scalable REST API Design
+- Authentication & Authorization (JWT)
+- Database Optimization & Indexing
+- Caching & Performance Optimization
+- AWS Cloud Architecture
+- CI/CD & Production Deployment
+- System Design & Technical Leadership
+
+---
+
+## 🤖 Currently Exploring
+
+- Agentic AI & Autonomous AI Agents
+- Large Language Models (LLMs)
+- AI-powered Applications
+- AI Agent Workflows
+- RAG (Retrieval-Augmented Generation)
+
+---
+
+# 📊 GitHub Analytics
+
+### ⭐ GitHub Statistics
+
+\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api?username=ashish-goyal-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=ashish-goyal-dev\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" height="180" /> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-goyal-dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-goyal-dev\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" /> \</p>
+
+### 📦 Total Public Repositories & ⭐ Stars Earned
+
+\<p align="center"> \<img src="[https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/ashish-goyal-dev&query=%24.public_repos&label=Public%20Repositories&color=blue&style=for-the-badge](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/ashish-goyal-dev\&query=%24.public_repos\&label=Public%20Repositories\&color=blue\&style=for-the-badge)" /> \<img src="[https://img.shields.io/github/stars/ashish-goyal-dev?style=for-the-badge&label=Stars%20Earned&color=yellow](https://img.shields.io/github/stars/ashish-goyal-dev?style=for-the-badge\&label=Stars%20Earned\&color=yellow)" /> \</p>
+
+### 🔥 Contribution Streak
+
+\<p align="center">
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=ashish-goyal-dev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ashish-goyal-dev\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+### 📈 Contribution Activity Graph
+
+\<p align="center"> \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ashish-goyal-dev&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=ashish-goyal-dev\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" /> \</p>
+
+---
+
+## 🚀 Featured Projects
+
+\<!-- Add your best GitHub repository names below. Replace REPOSITORY_NAME with your actual repository names. -->
+
+\<p align="center"> \<a href="[https://github.com/ashish-goyal-dev](https://github.com/ashish-goyal-dev)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ashish-goyal-dev&repo=REPOSITORY_NAME&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=ashish-goyal-dev\&repo=REPOSITORY_NAME\&theme=tokyonight\&hide_border=true)" /> \</a> \</p>
+
+**Project categories to showcase:**
+
+- ⚛️ React.js & Next.js Applications
+- 🚀 NestJS & Node.js Microservices
+- ☁️ AWS Cloud & Event-Driven Applications
+- 🏗️ System Design & Architecture
+- 🤖 Agentic AI & AI-powered Applications
+
+---
+
+## 🏆 Developer Philosophy
+
+> Great software is not just about writing code. It's about designing scalable systems, solving complex problems, and building reliable products.
+
+💡 *Keep Learning. Keep Building. Keep Innovating.*
+
+---
+
+\<p align="center">
+\<img src="[https://komarev.com/ghpvc/?username=ashish-goyal-dev&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=ashish-goyal-dev\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" />
+\</p>
+
+\<p align="center">
+\### ⭐ Thanks for visiting my GitHub profile!
+\*\*Let's connect, collaborate and build something amazing!\*\* 🚀
+\</p>
