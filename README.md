@@ -6,13 +6,12 @@
 
 I am a passionate Full Stack Developer with extensive experience in designing, developing, and maintaining scalable web applications, REST APIs, microservices, and cloud-based solutions.
 
-- 💻 **Frontend:** React.js, Redux, Next.js, JavaScript, TypeScript
+- 💻 **Frontend:** React.js, Redux, JavaScript, TypeScript
 - ⚙️ **Backend:** Node.js, NestJS, Express.js, PHP
 - ☁️ **Cloud:** AWS, EC2, S3, DynamoDB, EventBridge, CloudWatch
 - 🏗️ **Architecture:** Microservices, Event-Driven Architecture, REST APIs
 - 🗄️ **Databases:** PostgreSQL, MySQL, MongoDB, DynamoDB, Redis
 - 🤖 **Currently Learning:** Agentic AI, AI Agents & LLMs
-- 💬 **Ask me about:** React.js, NestJS, Microservices Architecture, AWS, Event-Driven Architecture, JavaScript, TypeScript, Node.js & PHP
 - 📫 **Email:** ashishgoyal1402@gmail.com
 
 ---
@@ -104,13 +103,6 @@ I am a passionate Full Stack Developer with extensive experience in designing, d
 
 # 📊 GitHub Analytics
 
-### ⭐ GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashish-goyal-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-goyal-dev&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ### 📦 Total Repositories & ⭐ Stars Earned
 
 <p align="center">
@@ -123,40 +115,6 @@ I am a passionate Full Stack Developer with extensive experience in designing, d
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashish-goyal-dev&theme=tokyonight&hide_border=true" />
 </p>
-
-### 📈 Contribution Activity Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashish-goyal-dev&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ashish-goyal-dev&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<!-- Replace these examples with your actual public repository names. -->
-
-<p align="center">
-  <a href="https://github.com/ashish-goyal-dev">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ashish-goyal-dev&repo=YOUR_REPOSITORY_1&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/ashish-goyal-dev">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ashish-goyal-dev&repo=YOUR_REPOSITORY_2&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
-**Project Areas:**
-- ⚛️ React.js & Next.js Applications
-- 🚀 NestJS & Node.js Microservices
-- ☁️ AWS Cloud & Event-Driven Applications
-- 🏗️ System Design & Architecture
-- 🤖 AI & Agentic AI Applications
 
 ---
 
